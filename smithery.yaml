@@ -1,0 +1,45 @@
+# Smithery manifest for QR Wall MCP Server
+# https://smithery.ai/
+
+name: QR Wall
+version: 1.0.0
+description: Read-only facts, pricing, use-case pages, licensed media and demo links for QR Wall, a live event photo and message wall. No authentication; no customer data.
+
+# MCP server configuration
+mcp:
+  transport: streamable-http
+  url: https://qrwall.live/mcp
+  authentication: none
+
+# Categories
+categories:
+  - events
+  - marketing
+  - reference
+  - knowledge-base
+
+# Tags for discoverability
+tags:
+  - event-wall
+  - photo-wall
+  - qr-code
+  - live-events
+  - pricing
+  - read-only
+  - no-auth
+  - weddings
+  - conferences
+  - parties
+
+# Links
+links:
+  website: https://qrwall.live
+  repository: https://github.com/joaquinOEF/qrwall-mcp
+  documentation: https://qrwall.live/facts
+  media: https://qrwall.live/media
+
+# Additional metadata
+metadata:
+  verified: true
+  read_only: true
+  no_customer_data: true
